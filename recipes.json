@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "아이스 아메리카노",
+    "category": "커피",
+    "description": "진하고 깔끔한 기본 아이스 커피",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/americano.png",
+    "ingredients": [
+      { "name": "에스프레소", "amount": 2, "unit": "샷" },
+      { "name": "물", "amount": 150, "unit": "ml" },
+      { "name": "얼음", "amount": 8, "unit": "개" }
+    ],
+    "steps": ["컵에 얼음을 가득 담는다", "물을 붓는다", "에스프레소를 붓고 가볍게 섞는다"]
+  },
+  {
+    "id": 2,
+    "name": "카페 라떼",
+    "category": "커피",
+    "description": "부드러운 우유와 에스프레소의 조합",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/hot_latte.png",
+    "ingredients": [
+      { "name": "에스프레소", "amount": 2, "unit": "샷" },
+      { "name": "우유", "amount": 200, "unit": "ml" }
+    ],
+    "steps": ["우유를 따뜻하게 데운다", "컵에 에스프레소를 담는다", "데운 우유를 천천히 붓는다"]
+  },
+  {
+    "id": 3,
+    "name": "바닐라 라떼",
+    "category": "커피",
+    "description": "바닐라 시럽으로 달콤함을 더한 라떼",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/vanilla_latte.png",
+    "ingredients": [
+      { "name": "에스프레소", "amount": 2, "unit": "샷" },
+      { "name": "우유", "amount": 200, "unit": "ml" },
+      { "name": "바닐라 시럽", "amount": 20, "unit": "ml" }
+    ],
+    "steps": ["컵에 바닐라 시럽을 넣는다", "에스프레소를 붓고 섞는다", "데운 우유를 붓는다"]
+  },
+  {
+    "id": 4,
+    "name": "말차 라떼",
+    "category": "논커피",
+    "description": "쌉쌀한 말차와 고소한 우유",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/matcha_latte.png",
+    "ingredients": [
+      { "name": "말차 가루", "amount": 5, "unit": "g" },
+      { "name": "뜨거운 물", "amount": 30, "unit": "ml" },
+      { "name": "우유", "amount": 200, "unit": "ml" }
+    ],
+    "steps": ["말차 가루를 뜨거운 물에 잘 푼다", "컵에 우유를 붓는다", "풀어둔 말차를 위에 붓는다"]
+  },
+  {
+    "id": 5,
+    "name": "딸기 라떼",
+    "category": "논커피",
+    "description": "상큼한 딸기청과 우유",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/strawberry_latte.png",
+    "ingredients": [
+      { "name": "딸기청", "amount": 60, "unit": "g" },
+      { "name": "우유", "amount": 200, "unit": "ml" },
+      { "name": "얼음", "amount": 6, "unit": "개" }
+    ],
+    "steps": ["컵 바닥에 딸기청을 담는다", "얼음을 넣는다", "우유를 천천히 붓는다"]
+  },
+  {
+    "id": 6,
+    "name": "얼그레이 밀크티",
+    "category": "티",
+    "description": "향긋한 얼그레이로 만든 밀크티",
+    "img_src": "https://raw.githubusercontent.com/naeun9/homecafe-recipes/main/earlgrey_milktea.png",
+    "ingredients": [
+      { "name": "얼그레이 티백", "amount": 2, "unit": "개" },
+      { "name": "뜨거운 물", "amount": 100, "unit": "ml" },
+      { "name": "우유", "amount": 150, "unit": "ml" },
+      { "name": "설탕", "amount": 10, "unit": "g" }
+    ],
+    "steps": ["뜨거운 물에 티백을 5분 우린다", "설탕을 넣고 녹인다", "데운 우유를 붓는다"]
+  }
+]
